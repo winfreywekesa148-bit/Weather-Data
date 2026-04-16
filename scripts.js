@@ -10,3 +10,25 @@ async function fetchWeatherAlerts(state) {
         console.error(error);
     }
 }    
+
+// alerts
+function displayAlerts(alerts) {
+    const alertContainer = document.querySelector('div');
+    alertContainer.innerHTML = '';
+
+    const alert = data.features;
+
+    alertTitle.textContent = alert.proterties.
+    headline;
+
+    alertTitle.textContent = `Current watches, warnings, and advisories for ${STATE_ABBR}: ${alerts.length}`;
+
+    alerts.forEach(alert => {
+        const alertItem = document.createElement('li');
+        alertItem.textContent = alert.properties.headline;
+        alertContainer.appendChild(alertItem);
+    });
+
+
+} 
+
