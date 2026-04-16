@@ -32,3 +32,10 @@ function displayAlerts(alerts) {
 
 } 
 
+// clear and update
+function clearError() {
+    const errorContainer = document.querySelector('error');
+    errorContainer.textContent = '';
+    
+}
+
